@@ -343,3 +343,4 @@ while True:
             break
         case _:
             print("Opção inválida!")
+#=====Autor do Código Guilherme Lucio Chaves ====#
